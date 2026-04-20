@@ -1,0 +1,1 @@
+[{"uid":"82128bf5fe90d82a","name":"test_login_success","time":{"start":1776303144250,"stop":1776303144251,"duration":1},"status":"passed","severity":"normal"},{"uid":"5ef0f1400685c3eb","name":"test_login_fail","time":{"start":1776303144256,"stop":1776303144256,"duration":0},"status":"passed","severity":"normal"}]
